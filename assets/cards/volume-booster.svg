@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="150" viewBox="0 0 400 150">
+<style>
+.t{font:700 19px 'Segoe UI',Ubuntu,'DejaVu Sans',sans-serif;fill:#e6edf3}
+.d{font:400 13.5px 'Segoe UI',Ubuntu,'DejaVu Sans',sans-serif;fill:#9da7b3}
+.meta{font:500 13px 'Segoe UI',Ubuntu,'DejaVu Sans',sans-serif;fill:#c9d1d9}
+.card{animation:rise .6s ease-out both}
+@keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+</style>
+<g class="card">
+<rect x="1" y="1" width="398" height="148" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+<rect x="1" y="1" width="6" height="148" rx="3" fill="#f472b6"/>
+<text x="24" y="38" class="t">volume-booster</text>
+<text x="24" y="68" class="d"><tspan x="24" dy="0">boost any tab's volume up to 600%</tspan></text>
+<circle cx="30" cy="124" r="6" fill="#f1e05a"/><text x="42" y="129" class="meta">JavaScript</text>
+</g>
+</svg>
