@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0b1020"/><stop offset="0.6" stop-color="#151b3a"/><stop offset="1" stop-color="#1f1240"/>
+  </linearGradient>
+  <linearGradient id="liq" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#22d3ee"/><stop offset="0.55" stop-color="#818cf8"/><stop offset="1" stop-color="#e879f9"/>
+  </linearGradient>
+  <linearGradient id="txt" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#67e8f9"/><stop offset="0.5" stop-color="#a5b4fc"/><stop offset="1" stop-color="#f0abfc"/>
+  </linearGradient>
+  <clipPath id="fc"><path d="M150 70 h44 v52 l52 98 a16 16 0 0 1 -14 23 h-120 a16 16 0 0 1 -14 -23 l52 -98 z"/></clipPath>
+  <filter id="glow"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<style>
+  .title{font:800 52px 'Segoe UI',Ubuntu,'DejaVu Sans',sans-serif;fill:url(#txt)}
+  .sub{font:500 21px 'DejaVu Sans Mono',Consolas,monospace;fill:#c7d2fe}
+  .tag{font:600 15px 'Segoe UI',Ubuntu,sans-serif;fill:#94a3b8;letter-spacing:3px}
+  .type{animation:type 3.2s steps(44,end) .4s both}
+  @keyframes type{from{width:0}to{width:560px}}
+  .caret{animation:blink 1s step-end infinite}
+  @keyframes blink{50%{opacity:0}}
+  .b{animation:up 4s ease-in infinite;opacity:0}
+  .b2{animation-delay:1.3s}.b3{animation-delay:2.6s}
+  @keyframes up{0%{transform:translateY(0);opacity:0}15%{opacity:.9}100%{transform:translateY(-120px);opacity:0}}
+  .wave{animation:wave 3s ease-in-out infinite alternate}
+  @keyframes wave{to{transform:translateX(-40px)}}
+  .spark{animation:twinkle 2.4s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+  @keyframes twinkle{50%{transform:scale(.6) rotate(45deg);opacity:.5}}
+</style>
+<rect width="1000" height="280" rx="20" fill="url(#bg)"/>
+<g stroke="#1e293b" stroke-width="1">
+  <path d="M0 40 H1000 M0 80 H1000 M0 120 H1000 M0 160 H1000 M0 200 H1000 M0 240 H1000"/>
+  <path d="M300 0 V280 M400 0 V280 M500 0 V280 M600 0 V280 M700 0 V280 M800 0 V280 M900 0 V280"/>
+</g>
+<g clip-path="url(#fc)">
+  <path class="wave" d="M60 165 q25 -12 50 0 t50 0 t50 0 t50 0 t50 0 v120 h-250 z" fill="url(#liq)" filter="url(#glow)"/>
+</g>
+<path d="M150 70 h44 v52 l52 98 a16 16 0 0 1 -14 23 h-120 a16 16 0 0 1 -14 -23 l52 -98 z" fill="none" stroke="#e2e8f0" stroke-width="7" stroke-linejoin="round"/>
+<rect x="140" y="60" width="64" height="14" rx="6" fill="#e2e8f0"/>
+<g fill="#a5f3fc" filter="url(#glow)">
+  <circle class="b" cx="164" cy="200" r="6"/><circle class="b b2" cx="182" cy="210" r="4"/><circle class="b b3" cx="172" cy="195" r="7"/>
+</g>
+<path class="spark" d="M250 60 l6 16 l16 6 l-16 6 l-6 16 l-6 -16 l-16 -6 l16 -6 z" fill="#fde047" filter="url(#glow)"/>
+<text x="320" y="96" class="tag">SAIKAT ROY · DHAKA, BANGLADESH</text>
+<text x="316" y="156" class="title">Welcome to the Lab</text>
+
+<clipPath id="tc"><rect class="type" x="320" y="176" width="560" height="40"/></clipPath>
+<text x="320" y="204" class="sub" clip-path="url(#tc)">&gt; me + an LLM, shipping weird useful tools_</text>
+<text x="320" y="246" class="tag" style="font-size:13px;letter-spacing:2px">LINUX · RUST · WEB · MADE IN BANGLADESH</text>
+</svg>

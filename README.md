@@ -1,13 +1,18 @@
 <div align="center">
 
-# 🧪 You've wandered into the lab.
+<img src="assets/banner.svg" width="100%" alt="Welcome to the Lab: me + an LLM, shipping weird useful tools">
 
-**This is where I let LLMs touch my code.**
-Things here may be half-baked, over-engineered, or written by a robot at 3 AM while I watched.
+<br>
 
-### 👉 The real me lives at **[@njmsaikat](https://github.com/njmsaikat)**
+<a href="https://github.com/njmsaikat"><img src="https://img.shields.io/badge/the%20real%20me-%40njmsaikat-111827?style=for-the-badge&logo=github&logoColor=white" alt="The real me: @njmsaikat"></a>
+<a href="https://saikatroy.netlify.app/"><img src="https://img.shields.io/badge/portfolio-saikatroy.netlify.app-0ea5e9?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio"></a>
+<img src="https://komarev.com/ghpvc/?username=saikatnjm&style=for-the-badge&color=8b5cf6&label=lab+visitors" alt="Profile views">
 
-[![Take me to the real Saikat](https://img.shields.io/badge/Take%20me%20to%20the%20real%20Saikat-%40njmsaikat-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/njmsaikat)
+<br><br>
+
+**This is where I let LLMs touch my code.** Things here may be half-baked, over-engineered, or written by a robot at 3 AM while I watched.
+
+<img src="assets/stats.svg" width="100%" alt="Lab stats">
 
 </div>
 
@@ -79,6 +84,14 @@ Things here may be half-baked, over-engineered, or written by a robot at 3 AM wh
 <!-- PROJECTS:END -->
 
 <sub>🤖 Updated every day by a GitHub Action.</sub>
+
+---
+
+### 🧰 Lab equipment
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=rust,c,python,ts,js,react,astro,nodejs,django,postgres,docker,nginx,aws,linux&perline=14" alt="Tech stack">
+</p>
 
 ---
 

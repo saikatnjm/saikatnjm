@@ -5,6 +5,8 @@ PROJECTS (curated list with live stars), WORKING (recently pushed repos),
 ACTIVITY (latest releases and new repos). Standard library only.
 """
 import json, os, re, sys, urllib.request
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from svg_cards import card, stats
 from datetime import datetime, timezone
 
 USER = "saikatnjm"
@@ -38,19 +40,33 @@ def esc(text):
     return text.replace("|", "\\|")
 
 
+ACCENTS = ["#22d3ee", "#a78bfa", "#34d399", "#f472b6", "#fbbf24"]
+CARDS = os.path.join(HERE, "..", "assets", "cards")
+
+
 def projects(repos):
+    os.makedirs(CARDS, exist_ok=True)
     out = []
-    for g in json.load(open(os.path.join(HERE, "projects.json"), encoding="utf-8")):
-        out.append(f"**{g['group']}**")
+    for gi, g in enumerate(json.load(open(os.path.join(HERE, "projects.json"), encoding="utf-8"))):
+        accent = ACCENTS[gi % len(ACCENTS)]
+        cells = []
         for name, desc in g["repos"]:
             r = repos.get(name.lower())
             if not r:
                 continue
-            stars = f" ⭐ {r['stargazers_count']}" if r["stargazers_count"] else ""
-            lang = f" ({r['language']})" if r.get("language") else ""
-            out.append(f"- [**{name}**]({r['html_url']}): {desc}{lang}{stars}")
-        out.append("")
+            with open(os.path.join(CARDS, f"{name}.svg"), "w", encoding="utf-8") as f:
+                f.write(card(name, desc, r.get("language"), r["stargazers_count"], accent))
+            cells.append(f'<a href="{r["html_url"]}"><img src="assets/cards/{name}.svg" width="49%" alt="{name}: {desc}"></a>')
+        out.append(f"#### {g['group']}\n\n<p>\n" + "\n".join(cells) + "\n</p>\n")
     return "\n".join(out).rstrip()
+
+
+def stats_strip(repos, releases):
+    own = [r for r in repos.values() if not r["fork"] and r["name"] not in SKIP]
+    langs = {r["language"] for r in own if r.get("language")}
+    svg = stats(len(own), sum(r["stargazers_count"] for r in own), len(langs), releases)
+    with open(os.path.join(HERE, "..", "assets", "stats.svg"), "w", encoding="utf-8") as f:
+        f.write(svg)
 
 
 def working(repos):
@@ -83,7 +99,8 @@ def activity(repos):
             events.append((rel[0]["published_at"],
                            f"🚀 Released [{r['name']} {rel[0]['tag_name']}]({rel[0]['html_url']})"))
     events.sort(reverse=True)
-    return "\n".join(f"- {text} · {ago(when)}" for when, text in events[:5])
+    releases = sum(1 for _, t in events if t.startswith("🚀"))
+    return "\n".join(f"- {text} · {ago(when)}" for when, text in events[:5]), releases
 
 
 def replace(text, name, body):
@@ -98,7 +115,9 @@ def main():
     text = open(README, encoding="utf-8").read()
     text = replace(text, "PROJECTS", projects(repos))
     text = replace(text, "WORKING", working(repos))
-    text = replace(text, "ACTIVITY", activity(repos))
+    act, releases = activity(repos)
+    text = replace(text, "ACTIVITY", act)
+    stats_strip(repos, releases)
     open(README, "w", encoding="utf-8").write(text)
 
 
