@@ -32,9 +32,9 @@ Things here may be half-baked, over-engineered, or written by a robot at 3 AM wh
 |---|---|---|
 | [Lockdot](https://github.com/saikatnjm/Lockdot) | gitattributes: the website is mostly generated | today |
 | [apiferry](https://github.com/saikatnjm/apiferry) | Docs: Mac steps for the macOS 15 "Not Opened" dialog in install.md | today |
-| [impossible-asmr-studio](https://github.com/saikatnjm/impossible-asmr-studio) | Terms, privacy and home page for the Impossible ASMR Studio TikTok app | 6 days ago |
 | [tapatomy](https://github.com/saikatnjm/tapatomy) | Fix mouse-wheel zoom: redraw when the orbit controls change | yesterday |
 | [bolt-app-security-fix](https://github.com/saikatnjm/bolt-app-security-fix) | Add README: before/after and how to run | 2 days ago |
+| [kagoj](https://github.com/saikatnjm/kagoj) | Add llms.txt, name AI crawlers in robots.txt, add Organization schema | 3 days ago |
 <!-- WORKING:END -->
 
 ### 📈 Recent activity
