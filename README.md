@@ -55,32 +55,44 @@
 ### 🔬 What came out of the lab
 
 <!-- PROJECTS:START -->
-**🐧 Linux desktop**
-- [**superv**](https://github.com/saikatnjm/superv): Win+V clipboard history for Linux (C) ⭐ 18
-- [**superdot**](https://github.com/saikatnjm/superdot): the Win+. emoji panel, for Linux (C)
-- [**tempo**](https://github.com/saikatnjm/tempo): system and music stats at a glance, a GNOME extension (JavaScript) ⭐ 1
-- [**alcatraz**](https://github.com/saikatnjm/alcatraz): Mac-style lock screen for GNOME 42–51 (JavaScript)
-- [**dimly**](https://github.com/saikatnjm/dimly): easy-on-the-eyes brightness for external monitors (Python) ⭐ 1
-- [**louder**](https://github.com/saikatnjm/louder): boost GNOME volume up to 300% (JavaScript) ⭐ 1
-- [**Lockdot**](https://github.com/saikatnjm/Lockdot): phone-style app lock for Linux, Windows and macOS (HTML)
-- [**snap-orphans**](https://github.com/saikatnjm/snap-orphans): safely clean up unused snaps (Python)
+#### 🐧 Linux desktop
 
-**🛠️ Developer tools**
-- [**apiferry**](https://github.com/saikatnjm/apiferry): a Postman-style API client, rewritten in Rust (Rust) ⭐ 7
-- [**bd-medicine-mcp**](https://github.com/saikatnjm/bd-medicine-mcp): MCP server for searching Bangladeshi medicines (Python)
-- [**bolt-app-security-fix**](https://github.com/saikatnjm/bolt-app-security-fix): a leaky Bolt.new app, found and fixed (TypeScript)
+<p>
+<a href="https://github.com/saikatnjm/superv"><img src="assets/cards/superv.svg" width="49%" alt="superv: Win+V clipboard history for Linux"></a>
+<a href="https://github.com/saikatnjm/superdot"><img src="assets/cards/superdot.svg" width="49%" alt="superdot: the Win+. emoji panel, for Linux"></a>
+<a href="https://github.com/saikatnjm/tempo"><img src="assets/cards/tempo.svg" width="49%" alt="tempo: system and music stats at a glance, a GNOME extension"></a>
+<a href="https://github.com/saikatnjm/alcatraz"><img src="assets/cards/alcatraz.svg" width="49%" alt="alcatraz: Mac-style lock screen for GNOME 42–51"></a>
+<a href="https://github.com/saikatnjm/dimly"><img src="assets/cards/dimly.svg" width="49%" alt="dimly: easy-on-the-eyes brightness for external monitors"></a>
+<a href="https://github.com/saikatnjm/louder"><img src="assets/cards/louder.svg" width="49%" alt="louder: boost GNOME volume up to 300%"></a>
+<a href="https://github.com/saikatnjm/Lockdot"><img src="assets/cards/Lockdot.svg" width="49%" alt="Lockdot: phone-style app lock for Linux, Windows and macOS"></a>
+<a href="https://github.com/saikatnjm/snap-orphans"><img src="assets/cards/snap-orphans.svg" width="49%" alt="snap-orphans: safely clean up unused snaps"></a>
+</p>
 
-**🇧🇩 Made for Bangladesh**
-- [**hisabbd**](https://github.com/saikatnjm/hisabbd): 40+ everyday calculators, in Bangla and English (TypeScript)
-- [**kagoj**](https://github.com/saikatnjm/kagoj): free, private paperwork tools for applicants (TypeScript)
-- [**bd-rail-ticket-alarm**](https://github.com/saikatnjm/bd-rail-ticket-alarm): rings the moment rail tickets open (JavaScript) ⭐ 1
-- [**bd-price-compare**](https://github.com/saikatnjm/bd-price-compare): compare shop prices in one click (JavaScript)
-- [**chobi**](https://github.com/saikatnjm/chobi): a movie library and player for BDIX FTP servers (JavaScript)
+#### 🛠️ Developer tools
 
-**🌐 Web and browser**
-- [**unupload**](https://github.com/saikatnjm/unupload): AI video, audio and image tools that never upload your files (TypeScript)
-- [**tapatomy**](https://github.com/saikatnjm/tapatomy): free 3D human anatomy in the browser (JavaScript)
-- [**volume-booster**](https://github.com/saikatnjm/volume-booster): boost any tab's volume up to 600% (JavaScript)
+<p>
+<a href="https://github.com/saikatnjm/apiferry"><img src="assets/cards/apiferry.svg" width="49%" alt="apiferry: a Postman-style API client, rewritten in Rust"></a>
+<a href="https://github.com/saikatnjm/bd-medicine-mcp"><img src="assets/cards/bd-medicine-mcp.svg" width="49%" alt="bd-medicine-mcp: MCP server for searching Bangladeshi medicines"></a>
+<a href="https://github.com/saikatnjm/bolt-app-security-fix"><img src="assets/cards/bolt-app-security-fix.svg" width="49%" alt="bolt-app-security-fix: a leaky Bolt.new app, found and fixed"></a>
+</p>
+
+#### 🇧🇩 Made for Bangladesh
+
+<p>
+<a href="https://github.com/saikatnjm/hisabbd"><img src="assets/cards/hisabbd.svg" width="49%" alt="hisabbd: 40+ everyday calculators, in Bangla and English"></a>
+<a href="https://github.com/saikatnjm/kagoj"><img src="assets/cards/kagoj.svg" width="49%" alt="kagoj: free, private paperwork tools for applicants"></a>
+<a href="https://github.com/saikatnjm/bd-rail-ticket-alarm"><img src="assets/cards/bd-rail-ticket-alarm.svg" width="49%" alt="bd-rail-ticket-alarm: rings the moment rail tickets open"></a>
+<a href="https://github.com/saikatnjm/bd-price-compare"><img src="assets/cards/bd-price-compare.svg" width="49%" alt="bd-price-compare: compare shop prices in one click"></a>
+<a href="https://github.com/saikatnjm/chobi"><img src="assets/cards/chobi.svg" width="49%" alt="chobi: a movie library and player for BDIX FTP servers"></a>
+</p>
+
+#### 🌐 Web and browser
+
+<p>
+<a href="https://github.com/saikatnjm/unupload"><img src="assets/cards/unupload.svg" width="49%" alt="unupload: AI video, audio and image tools that never upload your files"></a>
+<a href="https://github.com/saikatnjm/tapatomy"><img src="assets/cards/tapatomy.svg" width="49%" alt="tapatomy: free 3D human anatomy in the browser"></a>
+<a href="https://github.com/saikatnjm/volume-booster"><img src="assets/cards/volume-booster.svg" width="49%" alt="volume-booster: boost any tab's volume up to 600%"></a>
+</p>
 <!-- PROJECTS:END -->
 
 <sub>🤖 Updated every day by a GitHub Action.</sub>
