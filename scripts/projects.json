@@ -1,0 +1,25 @@
+[
+  {"group": "🐧 Linux desktop", "repos": [
+    ["superv", "Win+V clipboard history for Linux"],
+    ["superdot", "the Win+. emoji panel, for Linux"],
+    ["tempo", "system and music stats at a glance, a GNOME extension"],
+    ["alcatraz", "Mac-style lock screen for GNOME 42–51"],
+    ["dimly", "easy-on-the-eyes brightness for external monitors"],
+    ["louder", "boost GNOME volume up to 300%"],
+    ["Lockdot", "phone-style app lock for Linux, Windows and macOS"],
+    ["snap-orphans", "safely clean up unused snaps"]]},
+  {"group": "🛠️ Developer tools", "repos": [
+    ["apiferry", "a Postman-style API client, rewritten in Rust"],
+    ["bd-medicine-mcp", "MCP server for searching Bangladeshi medicines"],
+    ["bolt-app-security-fix", "a leaky Bolt.new app, found and fixed"]]},
+  {"group": "🇧🇩 Made for Bangladesh", "repos": [
+    ["hisabbd", "40+ everyday calculators, in Bangla and English"],
+    ["kagoj", "free, private paperwork tools for applicants"],
+    ["bd-rail-ticket-alarm", "rings the moment rail tickets open"],
+    ["bd-price-compare", "compare shop prices in one click"],
+    ["chobi", "a movie library and player for BDIX FTP servers"]]},
+  {"group": "🌐 Web and browser", "repos": [
+    ["unupload", "AI video, audio and image tools that never upload your files"],
+    ["tapatomy", "free 3D human anatomy in the browser"],
+    ["volume-booster", "boost any tab's volume up to 600%"]]}
+]
