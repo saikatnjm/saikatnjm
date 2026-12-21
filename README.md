@@ -25,10 +25,34 @@ Things here may be half-baked, over-engineered, or written by a robot at 3 AM wh
 
 ---
 
-### 🔬 Current experiments
+### 🔬 What came out of the lab
 
-- [**dopamine-site**](https://github.com/saikatnjm/dopamine-site): TypeScript, built with an LLM co-pilot
-- More coming as soon as the robot and I agree on variable names
+**🐧 Linux desktop**
+- [**superv**](https://github.com/saikatnjm/superv): Win+V clipboard history for Linux (C) ⭐ 18
+- [**superdot**](https://github.com/saikatnjm/superdot): the Win+. emoji panel, for Linux (C)
+- [**tempo**](https://github.com/saikatnjm/tempo): system and music stats at a glance, a GNOME extension
+- [**alcatraz**](https://github.com/saikatnjm/alcatraz): Mac-style lock screen for GNOME 42–51
+- [**dimly**](https://github.com/saikatnjm/dimly): easy-on-the-eyes brightness for external monitors
+- [**louder**](https://github.com/saikatnjm/louder): boost GNOME volume up to 300%
+- [**Lockdot**](https://github.com/saikatnjm/Lockdot): phone-style app lock for Linux, Windows and macOS
+- [**snap-orphans**](https://github.com/saikatnjm/snap-orphans): safely clean up unused snaps
+
+**🛠️ Developer tools**
+- [**apiferry**](https://github.com/saikatnjm/apiferry): a Postman-style API client, rewritten in Rust ⭐ 7
+- [**bd-medicine-mcp**](https://github.com/saikatnjm/bd-medicine-mcp): MCP server for searching Bangladeshi medicines
+- [**bolt-app-security-fix**](https://github.com/saikatnjm/bolt-app-security-fix): a leaky Bolt.new app, found and fixed
+
+**🇧🇩 Made for Bangladesh**
+- [**hisabbd**](https://github.com/saikatnjm/hisabbd): 40+ everyday calculators, in Bangla and English
+- [**kagoj**](https://github.com/saikatnjm/kagoj): free, private paperwork tools for applicants
+- [**bd-rail-ticket-alarm**](https://github.com/saikatnjm/bd-rail-ticket-alarm): rings the moment rail tickets open
+- [**bd-price-compare**](https://github.com/saikatnjm/bd-price-compare): compare shop prices in one click
+- [**chobi**](https://github.com/saikatnjm/chobi): a movie library and player for BDIX FTP servers
+
+**🌐 Web and browser**
+- [**unupload**](https://github.com/saikatnjm/unupload): AI video, audio and image tools that never upload your files
+- [**tapatomy**](https://github.com/saikatnjm/tapatomy): free 3D human anatomy in the browser
+- [**volume-booster**](https://github.com/saikatnjm/volume-booster): boost any tab's volume up to 600%
 
 ---
 
