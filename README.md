@@ -35,20 +35,20 @@
 <!-- WORKING:START -->
 | Project | Latest change | When |
 |---|---|---|
-| [Lockdot](https://github.com/saikatnjm/Lockdot) | gitattributes: the website is mostly generated | today |
+| [festival-atlas](https://github.com/saikatnjm/festival-atlas) | Home page refreshes daily (revalidate 1 day) so Coming up moves forwa… | today |
+| [hisabbd](https://github.com/saikatnjm/hisabbd) | Blog: রোজা কবে 2027: রমজান শুরু ও ঈদুল ফিতরের সম্ভাব্য তারিখ, আর কত দ… | today |
+| [Lockdot](https://github.com/saikatnjm/Lockdot) | README: Listed on Rustyard badge | today |
 | [apiferry](https://github.com/saikatnjm/apiferry) | Docs: Mac steps for the macOS 15 "Not Opened" dialog in install.md | today |
-| [tapatomy](https://github.com/saikatnjm/tapatomy) | Fix mouse-wheel zoom: redraw when the orbit controls change | yesterday |
-| [bolt-app-security-fix](https://github.com/saikatnjm/bolt-app-security-fix) | Add README: before/after and how to run | 2 days ago |
-| [kagoj](https://github.com/saikatnjm/kagoj) | Add llms.txt, name AI crawlers in robots.txt, add Organization schema | 3 days ago |
+| [tapatomy](https://github.com/saikatnjm/tapatomy) | Fix mouse-wheel zoom: redraw when the orbit controls change | 2 days ago |
 <!-- WORKING:END -->
 
 ### 📈 Recent activity
 
 <!-- ACTIVITY:START -->
 - 🚀 Released [Lockdot v0.3.2](https://github.com/saikatnjm/Lockdot/releases/tag/v0.3.2) · today
-- 🚀 Released [apiferry v0.2.15](https://github.com/saikatnjm/apiferry/releases/tag/v0.2.15) · today
-- 🆕 New project [tapatomy](https://github.com/saikatnjm/tapatomy) · 2 days ago
-- 🆕 New project [bolt-app-security-fix](https://github.com/saikatnjm/bolt-app-security-fix) · 2 days ago
+- 🚀 Released [apiferry v0.2.15](https://github.com/saikatnjm/apiferry/releases/tag/v0.2.15) · yesterday
+- 🆕 New project [tapatomy](https://github.com/saikatnjm/tapatomy) · 3 days ago
+- 🆕 New project [bolt-app-security-fix](https://github.com/saikatnjm/bolt-app-security-fix) · 3 days ago
 - 🚀 Released [bd-medicine-mcp v0.1.0](https://github.com/saikatnjm/bd-medicine-mcp/releases/tag/v0.1.0) · 3 days ago
 <!-- ACTIVITY:END -->
 
