@@ -8,6 +8,7 @@
 <a href="https://saikatroy.netlify.app/"><img src="https://img.shields.io/badge/portfolio-saikatroy.netlify.app-0ea5e9?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio"></a>
 <img src="https://komarev.com/ghpvc/?username=saikatnjm&style=for-the-badge&color=8b5cf6&label=lab+visitors" alt="Profile views">
 <a href="https://github.com/rustyardorg/rustyard/pulls?q=is%3Apr+is%3Amerged+author%3Asaikatnjm"><img src="https://rustyard.store/crew/deckhand.svg" height="28" alt="Rustyard crew: Deckhand"></a>
+<a href="https://buymeacoffee.com/njmsaikat"><img src="https://img.shields.io/badge/buy%20me%20a%20coffee-njmsaikat-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy me a coffee"></a>
 
 <br><br>
 
@@ -117,5 +118,10 @@ I build scalable backends with Python, Django, PostgreSQL, and React, and I depl
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/njmsaikat/)
 [![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://twitter.com/njmsaikat)
 [![Linktree](https://img.shields.io/badge/Linktree-43E55E?style=flat-square&logo=linktree&logoColor=white)](https://linktr.ee/njmsaikat)
+
+<p align="center">
+<a href="https://buymeacoffee.com/njmsaikat"><img src="https://img.buymeacoffee.com/button-api/?text=Fuel%20the%20lab&emoji=%E2%98%95&slug=njmsaikat&button_colour=FFDD00&font_colour=000000&font_family=Poppins&outline_colour=000000&coffee_colour=ffffff" height="48" alt="Buy me a coffee"></a>
+<br><sub>If a tool here saved you time, a coffee keeps the robot and me going ☕</sub>
+</p>
 
 <sub>⚠️ No humans were replaced in the making of this repo. Mostly.</sub>
