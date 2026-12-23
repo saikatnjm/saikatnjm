@@ -7,6 +7,7 @@
 <a href="https://github.com/njmsaikat"><img src="https://img.shields.io/badge/the%20real%20me-%40njmsaikat-111827?style=for-the-badge&logo=github&logoColor=white" alt="The real me: @njmsaikat"></a>
 <a href="https://saikatroy.netlify.app/"><img src="https://img.shields.io/badge/portfolio-saikatroy.netlify.app-0ea5e9?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio"></a>
 <img src="https://komarev.com/ghpvc/?username=saikatnjm&style=for-the-badge&color=8b5cf6&label=lab+visitors" alt="Profile views">
+<a href="https://github.com/rustyardorg/rustyard/pulls?q=is%3Apr+is%3Amerged+author%3Asaikatnjm"><img src="https://rustyard.store/crew/deckhand.svg" height="28" alt="Rustyard crew: Deckhand"></a>
 
 <br><br>
 
