@@ -37,21 +37,21 @@
 <!-- WORKING:START -->
 | Project | Latest change | When |
 |---|---|---|
-| [festival-atlas](https://github.com/saikatnjm/festival-atlas) | Home page refreshes daily (revalidate 1 day) so Coming up moves forwa… | yesterday |
-| [hisabbd](https://github.com/saikatnjm/hisabbd) | Blog: রোজা কবে 2027: রমজান শুরু ও ঈদুল ফিতরের সম্ভাব্য তারিখ, আর কত দ… | yesterday |
-| [Lockdot](https://github.com/saikatnjm/Lockdot) | README: Listed on Rustyard badge | yesterday |
-| [apiferry](https://github.com/saikatnjm/apiferry) | Docs: Mac steps for the macOS 15 "Not Opened" dialog in install.md | yesterday |
-| [tapatomy](https://github.com/saikatnjm/tapatomy) | Fix mouse-wheel zoom: redraw when the orbit controls change | 3 days ago |
+| [tapatomy](https://github.com/saikatnjm/tapatomy) | Add IndexNow key so Bing and other engines accept page updates | today |
+| [alcatraz](https://github.com/saikatnjm/alcatraz) | Add IndexNow key so Bing and other engines accept page updates | today |
+| [tempo](https://github.com/saikatnjm/tempo) | Add IndexNow key so Bing and other engines accept page updates | today |
+| [superdot](https://github.com/saikatnjm/superdot) | Add IndexNow key so Bing and other engines accept page updates | today |
+| [photoloft](https://github.com/saikatnjm/photoloft) | Add IndexNow key so Bing and other engines accept page updates | today |
 <!-- WORKING:END -->
 
 ### 📈 Recent activity
 
 <!-- ACTIVITY:START -->
-- 🚀 Released [Lockdot v0.3.2](https://github.com/saikatnjm/Lockdot/releases/tag/v0.3.2) · yesterday
-- 🚀 Released [apiferry v0.2.15](https://github.com/saikatnjm/apiferry/releases/tag/v0.2.15) · 2 days ago
-- 🆕 New project [tapatomy](https://github.com/saikatnjm/tapatomy) · 4 days ago
-- 🆕 New project [bolt-app-security-fix](https://github.com/saikatnjm/bolt-app-security-fix) · 4 days ago
-- 🚀 Released [bd-medicine-mcp v0.1.0](https://github.com/saikatnjm/bd-medicine-mcp/releases/tag/v0.1.0) · 4 days ago
+- 🆕 New project [photoloft](https://github.com/saikatnjm/photoloft) · today
+- 🚀 Released [Lockdot v0.3.2](https://github.com/saikatnjm/Lockdot/releases/tag/v0.3.2) · 2 days ago
+- 🚀 Released [apiferry v0.2.15](https://github.com/saikatnjm/apiferry/releases/tag/v0.2.15) · 3 days ago
+- 🆕 New project [tapatomy](https://github.com/saikatnjm/tapatomy) · 5 days ago
+- 🆕 New project [bolt-app-security-fix](https://github.com/saikatnjm/bolt-app-security-fix) · 5 days ago
 <!-- ACTIVITY:END -->
 
 ### 🔬 What came out of the lab
