@@ -11,6 +11,6 @@
 <rect x="1" y="1" width="6" height="148" rx="3" fill="#a78bfa"/>
 <text x="24" y="38" class="t">apiferry</text>
 <text x="24" y="68" class="d"><tspan x="24" dy="0">a Postman-style API client, rewritten in Rust</tspan></text>
-<circle cx="30" cy="124" r="6" fill="#dea584"/><text x="42" y="129" class="meta">Rust</text><text x="376" y="129" class="meta" text-anchor="end">★ 9</text>
+<circle cx="30" cy="124" r="6" fill="#dea584"/><text x="42" y="129" class="meta">Rust</text><text x="376" y="129" class="meta" text-anchor="end">★ 11</text>
 </g>
 </svg>
