@@ -37,21 +37,21 @@
 <!-- WORKING:START -->
 | Project | Latest change | When |
 |---|---|---|
-| [unupload](https://github.com/saikatnjm/unupload) | Merge pull request #1 from saikatnjm/feature/image-compressor | today |
-| [telegram-faq-bot](https://github.com/saikatnjm/telegram-faq-bot) | telegram-faq-bot v0.1.0: FAQ answers with human handover | today |
-| [tidyfold](https://github.com/saikatnjm/tidyfold) | v0.2.0 is released: put the new site live | today |
-| [dopamine-site](https://github.com/saikatnjm/dopamine-site) | Add CNG Driver game and maker links (#48) | today |
-| [apiferry](https://github.com/saikatnjm/apiferry) | Merge pull request #11 from saikatnjm/site/blog-december | today |
+| [unupload](https://github.com/saikatnjm/unupload) | Merge pull request #2 from saikatnjm/feature/developer-tools | today |
+| [telegram-faq-bot](https://github.com/saikatnjm/telegram-faq-bot) | telegram-faq-bot v0.1.0: FAQ answers with human handover | yesterday |
+| [tidyfold](https://github.com/saikatnjm/tidyfold) | v0.2.0 is released: put the new site live | yesterday |
+| [dopamine-site](https://github.com/saikatnjm/dopamine-site) | Add CNG Driver game and maker links (#48) | yesterday |
+| [apiferry](https://github.com/saikatnjm/apiferry) | Merge pull request #11 from saikatnjm/site/blog-december | yesterday |
 <!-- WORKING:END -->
 
 ### 📈 Recent activity
 
 <!-- ACTIVITY:START -->
-- 🆕 New project [telegram-faq-bot](https://github.com/saikatnjm/telegram-faq-bot) · today
-- 🚀 Released [tidyfold v0.2.0](https://github.com/saikatnjm/tidyfold/releases/tag/v0.2.0) · today
-- 🚀 Released [photoloft v0.2.0](https://github.com/saikatnjm/photoloft/releases/tag/v0.2.0) · today
-- 🆕 New project [tidyfold](https://github.com/saikatnjm/tidyfold) · today
-- 🆕 New project [photoloft](https://github.com/saikatnjm/photoloft) · yesterday
+- 🆕 New project [telegram-faq-bot](https://github.com/saikatnjm/telegram-faq-bot) · yesterday
+- 🚀 Released [tidyfold v0.2.0](https://github.com/saikatnjm/tidyfold/releases/tag/v0.2.0) · yesterday
+- 🚀 Released [photoloft v0.2.0](https://github.com/saikatnjm/photoloft/releases/tag/v0.2.0) · yesterday
+- 🆕 New project [tidyfold](https://github.com/saikatnjm/tidyfold) · yesterday
+- 🆕 New project [photoloft](https://github.com/saikatnjm/photoloft) · 2 days ago
 <!-- ACTIVITY:END -->
 
 ### 🔬 What came out of the lab
