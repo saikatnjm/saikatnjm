@@ -37,21 +37,21 @@
 <!-- WORKING:START -->
 | Project | Latest change | When |
 |---|---|---|
-| [photoloft](https://github.com/saikatnjm/photoloft) | Count site visits with Google Analytics, with a small notice | today |
-| [tidyfold](https://github.com/saikatnjm/tidyfold) | Count site visits with Google Analytics, with a small notice | today |
-| [dopamine-site](https://github.com/saikatnjm/dopamine-site) | Add big games section (Shakrain live, two coming) (#49) | today |
-| [unupload](https://github.com/saikatnjm/unupload) | Merge pull request #2 from saikatnjm/feature/developer-tools | yesterday |
-| [telegram-faq-bot](https://github.com/saikatnjm/telegram-faq-bot) | telegram-faq-bot v0.1.0: FAQ answers with human handover | 2 days ago |
+| [festival-atlas](https://github.com/saikatnjm/festival-atlas) | Blog: Gota seddho: recipe, ingredients and the Shital Shashthi story | today |
+| [photoloft](https://github.com/saikatnjm/photoloft) | Count site visits with Google Analytics, with a small notice | yesterday |
+| [tidyfold](https://github.com/saikatnjm/tidyfold) | Count site visits with Google Analytics, with a small notice | yesterday |
+| [dopamine-site](https://github.com/saikatnjm/dopamine-site) | Add big games section (Shakrain live, two coming) (#49) | yesterday |
+| [unupload](https://github.com/saikatnjm/unupload) | Merge pull request #2 from saikatnjm/feature/developer-tools | 2 days ago |
 <!-- WORKING:END -->
 
 ### 📈 Recent activity
 
 <!-- ACTIVITY:START -->
-- 🆕 New project [telegram-faq-bot](https://github.com/saikatnjm/telegram-faq-bot) · 2 days ago
-- 🚀 Released [tidyfold v0.2.0](https://github.com/saikatnjm/tidyfold/releases/tag/v0.2.0) · 2 days ago
-- 🚀 Released [photoloft v0.2.0](https://github.com/saikatnjm/photoloft/releases/tag/v0.2.0) · 2 days ago
-- 🆕 New project [tidyfold](https://github.com/saikatnjm/tidyfold) · 2 days ago
-- 🆕 New project [photoloft](https://github.com/saikatnjm/photoloft) · 3 days ago
+- 🆕 New project [telegram-faq-bot](https://github.com/saikatnjm/telegram-faq-bot) · 3 days ago
+- 🚀 Released [tidyfold v0.2.0](https://github.com/saikatnjm/tidyfold/releases/tag/v0.2.0) · 3 days ago
+- 🚀 Released [photoloft v0.2.0](https://github.com/saikatnjm/photoloft/releases/tag/v0.2.0) · 3 days ago
+- 🆕 New project [tidyfold](https://github.com/saikatnjm/tidyfold) · 3 days ago
+- 🆕 New project [photoloft](https://github.com/saikatnjm/photoloft) · 4 days ago
 <!-- ACTIVITY:END -->
 
 ### 🔬 What came out of the lab
