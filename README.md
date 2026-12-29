@@ -37,21 +37,21 @@
 <!-- WORKING:START -->
 | Project | Latest change | When |
 |---|---|---|
-| [festival-atlas](https://github.com/saikatnjm/festival-atlas) | Blog: Gota seddho: recipe, ingredients and the Shital Shashthi story | today |
-| [photoloft](https://github.com/saikatnjm/photoloft) | Count site visits with Google Analytics, with a small notice | yesterday |
-| [tidyfold](https://github.com/saikatnjm/tidyfold) | Count site visits with Google Analytics, with a small notice | yesterday |
-| [dopamine-site](https://github.com/saikatnjm/dopamine-site) | Add big games section (Shakrain live, two coming) (#49) | yesterday |
-| [unupload](https://github.com/saikatnjm/unupload) | Merge pull request #2 from saikatnjm/feature/developer-tools | 2 days ago |
+| [dumpsure](https://github.com/saikatnjm/dumpsure) | Prove the site's owner to Bing | today |
+| [photoloft](https://github.com/saikatnjm/photoloft) | Version 0.3.0; README, security page and site say what it does now | today |
+| [tidyfold](https://github.com/saikatnjm/tidyfold) | Windows updater: use Windows PowerShell's own modules, and plain erro… | today |
+| [dopamine-site](https://github.com/saikatnjm/dopamine-site) | Remove two unused big game pictures (#51) | today |
+| [festival-atlas](https://github.com/saikatnjm/festival-atlas) | Blog: Gota seddho: recipe, ingredients and the Shital Shashthi story | yesterday |
 <!-- WORKING:END -->
 
 ### 📈 Recent activity
 
 <!-- ACTIVITY:START -->
-- 🆕 New project [telegram-faq-bot](https://github.com/saikatnjm/telegram-faq-bot) · 3 days ago
-- 🚀 Released [tidyfold v0.2.0](https://github.com/saikatnjm/tidyfold/releases/tag/v0.2.0) · 3 days ago
-- 🚀 Released [photoloft v0.2.0](https://github.com/saikatnjm/photoloft/releases/tag/v0.2.0) · 3 days ago
-- 🆕 New project [tidyfold](https://github.com/saikatnjm/tidyfold) · 3 days ago
-- 🆕 New project [photoloft](https://github.com/saikatnjm/photoloft) · 4 days ago
+- 🚀 Released [tidyfold v0.2.1](https://github.com/saikatnjm/tidyfold/releases/tag/v0.2.1) · today
+- 🚀 Released [dumpsure v0.2.1](https://github.com/saikatnjm/dumpsure/releases/tag/v0.2.1) · today
+- 🆕 New project [dumpsure](https://github.com/saikatnjm/dumpsure) · today
+- 🆕 New project [telegram-faq-bot](https://github.com/saikatnjm/telegram-faq-bot) · 4 days ago
+- 🚀 Released [photoloft v0.2.0](https://github.com/saikatnjm/photoloft/releases/tag/v0.2.0) · 5 days ago
 <!-- ACTIVITY:END -->
 
 ### 🔬 What came out of the lab
