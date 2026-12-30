@@ -37,21 +37,21 @@
 <!-- WORKING:START -->
 | Project | Latest change | When |
 |---|---|---|
-| [dumpsure](https://github.com/saikatnjm/dumpsure) | Prove the site's owner to Bing | today |
-| [photoloft](https://github.com/saikatnjm/photoloft) | Version 0.3.0; README, security page and site say what it does now | today |
-| [tidyfold](https://github.com/saikatnjm/tidyfold) | Windows updater: use Windows PowerShell's own modules, and plain erro… | today |
-| [dopamine-site](https://github.com/saikatnjm/dopamine-site) | Remove two unused big game pictures (#51) | today |
-| [festival-atlas](https://github.com/saikatnjm/festival-atlas) | Blog: Gota seddho: recipe, ingredients and the Shital Shashthi story | yesterday |
+| [impossible-asmr-studio](https://github.com/saikatnjm/impossible-asmr-studio) | Add privacy policy for Studio (Facebook and Instagram) | today |
+| [festival-atlas](https://github.com/saikatnjm/festival-atlas) | Blog: replace dead sources in the Katwa Kartik and Saraswati wishes p… | today |
+| [dumpsure](https://github.com/saikatnjm/dumpsure) | README: add Rustyard listing badge | today |
+| [tidyfold](https://github.com/saikatnjm/tidyfold) | Site and README say what 0.2.1 really does: tabs, MCP, app caches, lo… | today |
+| [photoloft](https://github.com/saikatnjm/photoloft) | Build for macOS on Intel runners: Apple Silicon ones were not availab… | today |
 <!-- WORKING:END -->
 
 ### 📈 Recent activity
 
 <!-- ACTIVITY:START -->
+- 🚀 Released [photoloft v0.3.0](https://github.com/saikatnjm/photoloft/releases/tag/v0.3.0) · today
 - 🚀 Released [tidyfold v0.2.1](https://github.com/saikatnjm/tidyfold/releases/tag/v0.2.1) · today
 - 🚀 Released [dumpsure v0.2.1](https://github.com/saikatnjm/dumpsure/releases/tag/v0.2.1) · today
-- 🆕 New project [dumpsure](https://github.com/saikatnjm/dumpsure) · today
-- 🆕 New project [telegram-faq-bot](https://github.com/saikatnjm/telegram-faq-bot) · 4 days ago
-- 🚀 Released [photoloft v0.2.0](https://github.com/saikatnjm/photoloft/releases/tag/v0.2.0) · 5 days ago
+- 🆕 New project [dumpsure](https://github.com/saikatnjm/dumpsure) · yesterday
+- 🆕 New project [telegram-faq-bot](https://github.com/saikatnjm/telegram-faq-bot) · 5 days ago
 <!-- ACTIVITY:END -->
 
 ### 🔬 What came out of the lab
