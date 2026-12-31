@@ -37,21 +37,21 @@
 <!-- WORKING:START -->
 | Project | Latest change | When |
 |---|---|---|
-| [impossible-asmr-studio](https://github.com/saikatnjm/impossible-asmr-studio) | Add privacy policy for Studio (Facebook and Instagram) | today |
-| [festival-atlas](https://github.com/saikatnjm/festival-atlas) | Blog: replace dead sources in the Katwa Kartik and Saraswati wishes p… | today |
-| [dumpsure](https://github.com/saikatnjm/dumpsure) | README: add Rustyard listing badge | today |
-| [tidyfold](https://github.com/saikatnjm/tidyfold) | Site and README say what 0.2.1 really does: tabs, MCP, app caches, lo… | today |
-| [photoloft](https://github.com/saikatnjm/photoloft) | Build for macOS on Intel runners: Apple Silicon ones were not availab… | today |
+| [kagoj](https://github.com/saikatnjm/kagoj) | Fix KU exam times and marine deadline; radar reads real notice pages | today |
+| [impossible-asmr-studio](https://github.com/saikatnjm/impossible-asmr-studio) | Add privacy policy for Studio (Facebook and Instagram) | yesterday |
+| [festival-atlas](https://github.com/saikatnjm/festival-atlas) | Blog: replace dead sources in the Katwa Kartik and Saraswati wishes p… | yesterday |
+| [dumpsure](https://github.com/saikatnjm/dumpsure) | README: add Rustyard listing badge | yesterday |
+| [tidyfold](https://github.com/saikatnjm/tidyfold) | Site and README say what 0.2.1 really does: tabs, MCP, app caches, lo… | yesterday |
 <!-- WORKING:END -->
 
 ### 📈 Recent activity
 
 <!-- ACTIVITY:START -->
-- 🚀 Released [photoloft v0.3.0](https://github.com/saikatnjm/photoloft/releases/tag/v0.3.0) · today
-- 🚀 Released [tidyfold v0.2.1](https://github.com/saikatnjm/tidyfold/releases/tag/v0.2.1) · today
-- 🚀 Released [dumpsure v0.2.1](https://github.com/saikatnjm/dumpsure/releases/tag/v0.2.1) · today
-- 🆕 New project [dumpsure](https://github.com/saikatnjm/dumpsure) · yesterday
-- 🆕 New project [telegram-faq-bot](https://github.com/saikatnjm/telegram-faq-bot) · 5 days ago
+- 🚀 Released [photoloft v0.3.0](https://github.com/saikatnjm/photoloft/releases/tag/v0.3.0) · yesterday
+- 🚀 Released [tidyfold v0.2.1](https://github.com/saikatnjm/tidyfold/releases/tag/v0.2.1) · yesterday
+- 🚀 Released [dumpsure v0.2.1](https://github.com/saikatnjm/dumpsure/releases/tag/v0.2.1) · yesterday
+- 🆕 New project [dumpsure](https://github.com/saikatnjm/dumpsure) · 2 days ago
+- 🆕 New project [telegram-faq-bot](https://github.com/saikatnjm/telegram-faq-bot) · 6 days ago
 <!-- ACTIVITY:END -->
 
 ### 🔬 What came out of the lab
